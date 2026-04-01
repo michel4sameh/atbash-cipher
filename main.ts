@@ -42,6 +42,6 @@ export function decode(cipherText: string): string
       ret += String.fromCharCode('a'.charCodeAt(0) + distance);
   }
   
-  return ret.trim();
+  return ret;
   
 }
